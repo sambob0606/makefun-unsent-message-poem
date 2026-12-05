@@ -1,0 +1,3 @@
+# Strategy
+
+The gate accepts 1 to 1000 UTF-8 characters, so the poem is kept well under that limit while the brief mentions 2000. The poem carries the unsent message through one concrete scene rather than explaining the theme: a phone draft, a kitchen argument remembered in a single image, ordinary acts (tea, watering a plant) that show time passing without the message being sent, and a closing turn that separates meaning the words from being able to send them. Free verse with short lines keeps the rhythm controlled and the voice plain, aiming at the judge's order of criteria: feeling first, then imagery and language, then originality.
